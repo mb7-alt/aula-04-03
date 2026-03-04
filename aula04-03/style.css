@@ -1,0 +1,22 @@
+body{
+    font-family: 'AvalonSSK';
+    text-align: center;
+    font-size: 50px;
+    background-color: #222;
+    color: #00ff00;
+    padding-top: 50px;
+}
+
+button{
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    background-color: #00ff00;
+    color:#222;
+}
+
+@font-face {
+    font-family: 'AvalonSSK';
+    src: url("avalonssk.ttf");
+}
